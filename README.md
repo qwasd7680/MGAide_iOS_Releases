@@ -4,6 +4,8 @@ MGAide iOS 的公开安装包与更新说明。本仓库用于版本分发。
 
 [下载最新正式版](https://github.com/qwasd7680/MGAide_iOS_Releases/releases/latest)
 
+[下载 8.6.0-beta 测试版](https://github.com/qwasd7680/MGAide_iOS_Releases/releases/tag/v8.6.0-beta) · [查看本版升级内容](releases/v8.6.0-beta.md)
+
 ## 安装
 
 - 支持 iOS / iPadOS 17 或更新版本。
